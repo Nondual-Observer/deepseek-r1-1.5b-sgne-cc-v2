@@ -17,6 +17,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24398164"
     description: "Zenodo Concept DOI (all versions)"
+  - type: url
+    value: "https://hexagonmath.org/abs/2611.00955v1"
+    description: "Hexagon preprint (hexagon:2611.00955v1, SGNE-CC v1 + v2)"
 repository-code: "https://github.com/Nondual-Observer/deepseek-r1-1.5b-sgne-cc-v2"
 license: "Apache-2.0"
 keywords:
