@@ -1,5 +1,6 @@
 # SGNE-CC v2: Сферическая правка 205 столбцов весов `DeepSeek-R1-Distill-Qwen-1.5B`
 
+[![Hexagon](https://img.shields.io/badge/Hexagon-2611.00955v1-blue.svg)](https://hexagonmath.org/abs/2611.00955v1)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24398165.svg)](https://doi.org/10.5281/zenodo.24398165)
 
 **[English version (README.md)](README.md)** · **[Полная статья (RU)](article/ARTICLE_RU.md)** · **[Full Paper (EN)](article/ARTICLE_EN.md)** · **[Наборы данных и лицензии](DATASETS_AND_LICENSES.md)** · **Автор:** И. М. Жук ([ORCID 0009-0003-1670-8388](https://orcid.org/0009-0003-1670-8388))
@@ -7,6 +8,7 @@
 > **Связь версий (`v1` и `v2`) и теоретическая основа (ТНР):**  
 > - **`v1` (`Qwen3.5-0.8B`, гибрид `GatedDeltaNet + Attention`):** [`Nondual-Observer/Qwen3.5-0.8B-SGNE-CC`](https://huggingface.co/Nondual-Observer/Qwen3.5-0.8B-SGNE-CC) · [`Nondual-Observer/dna-weight-editing`](https://github.com/Nondual-Observer/dna-weight-editing) · [DOI: `10.5281/zenodo.24235218`](https://doi.org/10.5281/zenodo.24235218) (`1 984` изменённых столбца и `1` строка ворот, `0.270%` весов).  
 > - **`v2` (Данный репозиторий — `DeepSeek-R1-Distill-Qwen-1.5B`, чистый `SwiGLU`-трансформер):** **[`Nondual-Observer/DeepSeek-R1-Distill-Qwen-1.5B-SGNE-CC-v2`](https://huggingface.co/Nondual-Observer/DeepSeek-R1-Distill-Qwen-1.5B-SGNE-CC-v2)** · [DOI: `10.5281/zenodo.24398165`](https://doi.org/10.5281/zenodo.24398165) (Concept DOI [`10.5281/zenodo.24398164`](https://doi.org/10.5281/zenodo.24398164)) · **`205` столбцов `mlp.down_proj` (`0.0177%` весов)**, ноль изменений внимания, ворот, нормировок и кода инференса; проверка при бюджете **`32 768` новых токенов** на `1 054` задачах (`5` бенчмарков, `5 270` трасс).  
+> - **Объединённый препринт (`SGNE-CC v1 + v2`):** [Hexagon `2611.00955v1`](https://hexagonmath.org/abs/2611.00955v1) ([PDF](https://hexagonmath.org/pdf/2611.00955v1)).  
 > - **Теоретическая основа (ТНР):** *Теория Наблюдаемого Различения (ТНР)* ([`Nondual-Observer/DOTheory`](https://github.com/Nondual-Observer/DOTheory/blob/main/README_RU.md) · [Zenodo Concept DOI: `10.5281/zenodo.23481643`](https://doi.org/10.5281/zenodo.23481643)).
 
 ---
