@@ -76,3 +76,7 @@ python3 patch/apply_sgne_cc_v2_205_to_safetensors.py \
 - `datasets/` — `4` non-math benchmark JSON datasets + [`math500_ids_manifest.json`](datasets/math500_ids_manifest.json) (`unique_id` + `prompt_sha256` without raw `MATH-500` texts; see [`DATASETS_AND_LICENSES.md`](DATASETS_AND_LICENSES.md))
 - `traces/` — `20` raw `65_REAL32K_*.jsonl` non-math trace files + [`math500_per_item_results.json`](traces/math500_per_item_results.json) (`2,500` `MATH-500` per-item scores, token counts, and `text_sha256` digests without raw problem texts; `5,270` total records) + [`shared_rows/`](traces/shared_rows/) (`5` `MATH-500` runs in cross-lab `shared-rows` JSONL format)
 - `verification/` — [`SHA256_MANIFEST.json`](verification/SHA256_MANIFEST.json), [`SHA256_AND_METRICS_CERTIFICATE.json`](verification/SHA256_AND_METRICS_CERTIFICATE.json), and [`verify_repo_integrity.py`](verification/verify_repo_integrity.py)
+
+## License & Patent Notice
+
+The `SGNE-CC v2` weight patch, surgical methods, verification scripts, and documentation are licensed under the **DOT SGNE Non-Commercial Research License v1.0** ([`LICENSE`](LICENSE)) for non-commercial research and personal evaluation only. **No patent license is granted for commercial use.** Underlying base model `deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B` is licensed under MIT.
