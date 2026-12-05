@@ -76,3 +76,7 @@ python3 patch/apply_sgne_cc_v2_205_to_safetensors.py \
 - `datasets/` — `4` нематематических набора в JSON + [`math500_ids_manifest.json`](datasets/math500_ids_manifest.json) (`unique_id` + `prompt_sha256` без текстов условий `MATH-500`; см. [`DATASETS_AND_LICENSES.md`](DATASETS_AND_LICENSES.md))
 - `traces/` — `20` нематематических файлов `65_REAL32K_*.jsonl` + [`math500_per_item_results.json`](traces/math500_per_item_results.json) (`2 500` построчных оценок, счётчиков токенов и `text_sha256` для `MATH-500` без текстов условий; всего `5 270` записей) + [`shared_rows/`](traces/shared_rows/) (`5` прогонов `MATH-500` в кросс-лабораторном формате `shared-rows` JSONL)
 - `verification/` — [`SHA256_MANIFEST.json`](verification/SHA256_MANIFEST.json), [`SHA256_AND_METRICS_CERTIFICATE.json`](verification/SHA256_AND_METRICS_CERTIFICATE.json) и [`verify_repo_integrity.py`](verification/verify_repo_integrity.py)
+
+## Лицензия и патентное уведомление
+
+Патч весов `SGNE-CC v2`, методы сферической хирургии, скрипты проверки и документация распространяются по лицензии **DOT SGNE Non-Commercial Research License v1.0** ([`LICENSE`](LICENSE)) исключительно для некоммерческих исследований и личной оценки. **No patent license is granted for commercial use.** Исходная базовая модель `deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B` распространяется под лицензией MIT.
